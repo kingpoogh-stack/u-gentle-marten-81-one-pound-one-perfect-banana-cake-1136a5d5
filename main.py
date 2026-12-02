@@ -1,30 +1,30 @@
 import os
 
 recipe = """One Pound, One Perfect Banana Cake
-Oven: 175 C / 350 F. Pan: 23cm / 9in loaf tin, buttered.
-Ingredients (each exactly 1 lb / 454 g):
-- 1 lb (454 g) unsalted butter, softened
-- 1 lb (454 g) granulated white sugar
-- 1 lb (454 g) fresh eggs (about 8), room temp
-- 1 lb (454 g) all-purpose flour
-- 1 lb (454 g) very ripe speckled bananas, mashed
+Bake at 175C / 350F. Pan: 23cm / 9in loaf tin, buttered.
 
-Cream butter and sugar for 5 minutes until pale and fluffy. Beat in eggs one by one. Gently fold in flour and mashed bananas until combined. Pour into tin. Bake 55-60 minutes until a skewer comes out clean. Cool 20 minutes in pan.
-Golden tender crumb, rich butter aroma, and deep natural banana sweetness.
+Ingredients (1 lb / 454 g each):
+- 1 lb (454 g) very ripe bananas, well mashed
+- 1 lb (454 g) soft unsalted butter
+- 1 lb (454 g) granulated sugar
+- 1 lb (454 g) large eggs
+- 1 lb (454 g) all-purpose flour
+
+Cream butter and sugar for 5 minutes until light and pale. Beat in eggs one by one thoroughly. Fold in mashed bananas, then gently fold in flour. Pour into the prepared tin.
+
+Bake 55 to 60 minutes until a wooden skewer inserted in the center comes out clean. Cool in the tin 15 minutes, then transfer to a wire rack.
+
+Golden caramelised edges frame a moist crumb with rich caramel notes and pure banana sweetness.
 
 Variations:
-1. Fold 100g toasted pecans into the batter.
-2. Brush warm baked cake with dark rum.
+1. Fold in 150g toasted chopped pecans.
+2. Brush warm cake with dark rum.
 
 Tips:
-1. Moist crumb: Pull when skewer shows moist crumbs, never wet batter.
-2. Even rise: Use room temp eggs and butter so emulsion holds.
-3. Banana flavour: Choose heavily speckled, soft black bananas."""
+1. Moist crumb: use jet-black overripe bananas for moisture.
+2. Even rise: warm butter and eggs for emulsion.
+3. Banana flavour: mash thoroughly for distribution."""
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
+os.makedirs('/output', exist_ok=True)
+with open('/output/entry.txt', 'w', encoding='utf-8') as f:
     f.write(recipe)
-
-length = len(recipe)
-print(f"Character count: {length}")
-print(recipe)
